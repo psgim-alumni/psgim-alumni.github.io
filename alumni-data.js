@@ -1318,17 +1318,57 @@ const ALUMNI_DATA = [
   },
   {
     "id": 33,
-    "name": "MR. VENKATESH MYSORE",
-    "position": "CEO, Kolkata Knight Riders (KKR) and REd Chillies Entertainment Pvt. Ltd",
+    "name": "Mr. Venkatesh Mysore",
+    "position": "CEO, Red Chillies Entertainment & CEO & MD, Kolkata Knight Riders (KKR)",
     "description": "MBA 1983 - 1985 / DA Awardee -2006",
     "year": 2006,
     "batch": "1983 - 1985",
     "image": "https://psgmaa.com/wp-content/uploads/elementor/thumbs/venkatesh-mysore-final-q3apk464aidia30nmt9hpk8ut1z0xty4m0s089jqsc.jpg",
     "sector": "Media, Sports & Entertainment",
     "decade": "1980s",
-    "company": "Kolkata Knight Riders (KKR) and REd Chillies Entertainment Pvt. Ltd",
+    "company": "Kolkata Knight Riders & Red Chillies Entertainment",
     "profile": {
-      "about": "Mr. Venkatesh S. Mysore ('Venky') is the Chief Executive Officer of Red Chillies Entertainment Pvt. Ltd. and Managing Director of Kolkata Knight Riders (KKR), where he corporatised the franchise and made it profitable. With over 25 years in global insurance and finance, he previously served as Country Head of Sun Life Financial India and MD & CEO of MetLife India Insurance."
+      "about": "An alumnus of PSGIM (MBA 1983–1985), Mr. Venkatesh S. Mysore ('Venky') is the Chief Executive Officer of Red Chillies Entertainment Pvt. Ltd. and CEO & Managing Director of Kolkata Knight Riders (KKR). Since taking the helm of KKR in 2010, he corporatised the franchise, expanded it globally into the Caribbean Premier League (Trinbago Knight Riders) and Major League Cricket (Los Angeles Knight Riders), and drove sustained profitability. Earlier, he spent over 25 years in the global insurance and financial services industry across North America and Asia, including serving as Managing Director & CEO of MetLife India Insurance and Country Head of Sun Life Financial India.",
+      "experiences": [
+        {
+          "role": "Chief Executive Officer (CEO)",
+          "company": "Red Chillies Entertainment Pvt. Ltd.",
+          "period": "Feb 2013 – Present",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.redchillies.com/"
+        },
+        {
+          "role": "CEO & Managing Director",
+          "company": "Kolkata Knight Riders (KKR)",
+          "period": "Oct 2010 – Present",
+          "location": "Kolkata & Mumbai, India",
+          "url": "https://www.kkr.in/"
+        },
+        {
+          "role": "Managing Director & CEO",
+          "company": "MetLife India Insurance Company Ltd.",
+          "period": "2007 – 2010",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://www.pnbmetlife.com/"
+        },
+        {
+          "role": "Country Head (India Division) & Vice President (Asia)",
+          "company": "Sun Life Financial Inc.",
+          "period": "Up to Jan 2007",
+          "location": "India & Asia",
+          "url": "https://www.sunlife.com/"
+        }
+      ],
+      "associatedOrgs": [
+        {
+          "org": "American Chamber of Commerce (Bangalore Chapter)",
+          "role": "Former Chairman (2002 – 2003)"
+        },
+        {
+          "org": "Corporate Board Appointments",
+          "role": "Former Director — Birla Sun Life Insurance, Birla Sun Life AMC, Oberoi Realty Ltd., and Gujarat Sidhee Cement Ltd."
+        }
+      ]
     }
   },
   {
