@@ -1281,17 +1281,39 @@ const ALUMNI_DATA = [
   },
   {
     "id": 32,
-    "name": "MR. RADHAKRISHNAN",
-    "position": "Politician, Member of Parliament, Puducherry constituency",
+    "name": "Mr. R. Radhakrishnan",
+    "position": "Former Member of Parliament (Lok Sabha) & Former Speaker, Puducherry",
     "description": "MBA 1996 - 1998 / DA Awardee - 2007",
     "year": 2007,
     "batch": "1996 - 1998",
     "image": "https://psgmaa.com/wp-content/uploads/elementor/thumbs/radhakrishnan-q3apk0erj68czn648rmzfl70fihk31j79i62b5pbh8.jpg",
     "sector": "Public Service & Governance",
     "decade": "1990s",
-    "company": "Puducherry constituency",
+    "company": "Parliament of India / Puducherry",
     "profile": {
-      "about": "Mr. R. Radhakrishnan is a Member of Parliament representing the Puducherry Lok Sabha constituency (elected in 2014). Earlier, he was twice elected to the Puducherry Legislative Assembly (2001, 2006), served as Chairman of the Pondicherry Slum Clearance Board (2001–2006), and served as Speaker of the Puducherry Assembly (2006–2011)."
+      "about": "An alumnus of PSGIM (MBA 1996–1998), Mr. R. Radhakrishnan is a senior public leader from Puducherry. He served as Member of Parliament (Lok Sabha) representing the Puducherry constituency from 2014 to 2019. Earlier, he was elected twice to the Puducherry Legislative Assembly (2001, 2006), served as Chairman of the Pondicherry Slum Clearance Board (2001–2006), and served as Speaker of the Puducherry Legislative Assembly from 2006 to 2011.",
+      "experiences": [
+        {
+          "role": "Member of Parliament (Lok Sabha)",
+          "company": "Parliament of India (Puducherry Constituency)",
+          "period": "May 2014 – May 2019",
+          "location": "New Delhi & Puducherry, India",
+          "url": "https://sansad.in/ls"
+        },
+        {
+          "role": "Speaker of the Legislative Assembly",
+          "company": "Puducherry Legislative Assembly",
+          "period": "2006 – 2011",
+          "location": "Puducherry, India",
+          "url": "https://www.py.gov.in/"
+        },
+        {
+          "role": "Member of Legislative Assembly (MLA) & Chairman, Slum Clearance Board",
+          "company": "Government of Puducherry",
+          "period": "2001 – 2006",
+          "location": "Puducherry, India"
+        }
+      ]
     }
   },
   {
