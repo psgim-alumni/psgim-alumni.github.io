@@ -1403,7 +1403,7 @@ const ALUMNI_DATA = [
   },
   {
     "id": 35,
-    "name": "MRS. SAILAJA KIRON",
+    "name": "Mrs. Sailaja Kiron",
     "position": "Managing Director, Margadarsi Chit Fund, Hyderabad",
     "description": "MBA 1986 - 1988 / DA Awardee - 2004",
     "year": 2004,
@@ -1413,7 +1413,16 @@ const ALUMNI_DATA = [
     "decade": "1980s",
     "company": "Hyderabad",
     "profile": {
-      "about": "An MBA graduate, Mrs. Sailaja Kiron is the Managing Director of Margadarsi Chit Fund (part of the Eenadu business house), scaling its turnover to Rs. 5,000 crores. She also leads 'Kalanjali', promoting Indian artisans and handicrafts since 1992, and is Director of the women's destination store 'Brisah' in Hyderabad."
+      "about": "An MBA graduate, Mrs. Sailaja Kiron is the Managing Director of Margadarsi Chit Fund (part of the Eenadu business house), scaling its turnover to Rs. 5,000 crores. She also leads 'Kalanjali', promoting Indian artisans and handicrafts since 1992, and is Director of the women's destination store 'Brisah' in Hyderabad.",
+      "experiences": [
+        {
+          "role": "Managing Director",
+          "company": "Margadarsi Chit Fund Private Limited",
+          "period": "Jan 1990 – Present",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.margadarsi.com/"
+        }
+      ]
     }
   },
   {
