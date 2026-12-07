@@ -183,7 +183,7 @@ const ALUMNI_DATA = [
     "decade": "1980s",
     "company": "New Delhi",
     "profile": {
-      "about": "Mr. T. Rajkumar is a dynamic and versatile industrialist based in Coimbatore. He is the Chairman of Sri Mahasakthi Mills Limited, Foundation One Infrastructures Pvt. Ltd., the Southern India Mills' Association (Coimbatore) and the SIMA Cotton Development & Research Association (SIMA CDRA). He is the Vice Chairman of the Confederation of Indian Textile Industry (CITI), New Delhi. He is also a member of the governing council of NGM College, Pollachi and PPG College of Technology. He is a Member of the Academic Council of PSG College of Arts and Science and a member in the Board of Studies of Bharathiar University and PSG Institute of Management. He is the Secretary of Nachimuthu Gounder Rukmani Ammal Charitable Trust and Joint Secretary of Sri Purandaradasar Sangeetha Vidyalaya (Coimbatore), a social and cultural organization dedicated to the cause of development of Arts and Music.",
+      "about": "Mr. T. Rajkumar is a Director of the Sakthi Group of Companies and a distinguished industrialist based in Coimbatore with extensive leadership across the textile industry, infrastructure, corporate governance, skill development, and public policy. An alumnus of PSG CAS and PSG Institute of Management (MBA 1989–1991), he is the Chairman of Sri Mahasakthi Mills Limited and Foundation One Infrastructures Pvt. Ltd. He has served in apex national roles including Chairman of the Confederation of Indian Textile Industry (CITI), Chairman of the Textile Sector Skill Council (TSC), Founding Chairman of the National Committee on Textiles and Clothing (NCTC), Vice Chairman of SITRA, and Director of NSDC & NSDC International. He has also represented Indian industry globally, including signing an MoU with the Taiwan Textile Research Institute (TTRI).",
       "experiences": [
         {
           "role": "Chairman",
@@ -202,19 +202,43 @@ const ALUMNI_DATA = [
       ],
       "associatedOrgs": [
         {
-          "org": "National Skill Development Corporation (NSDC)",
-          "role": "Former Director · 2019 – Present; Director in NSDC and NSDC International (2019 – 2024)"
+          "org": "Confederation of Indian Textile Industry (CITI)",
+          "role": "Chairman & Chairman, Standing Committee on Cotton"
+        },
+        {
+          "org": "Textile Sector Skill Council (TSC)",
+          "role": "Chairman"
+        },
+        {
+          "org": "National Skill Development Corporation (NSDC & NSDC International)",
+          "role": "Former Director (2019 – 2024)"
+        },
+        {
+          "org": "The South India Textile Research Association (SITRA)",
+          "role": "Vice Chairman"
+        },
+        {
+          "org": "National Committee on Textiles and Clothing (NCTC)",
+          "role": "Founding Chairman"
         },
         {
           "org": "The Southern India Mills' Association (SIMA)",
-          "role": "Chairman · 2013 – 2015"
+          "role": "Chairman (2013 – 2015)"
         },
         {
-          "org": "SIMA Cotton Development Research Association (SIMA CDRA)",
-          "role": "Chairman · 2012 – 2014"
+          "org": "SIMA Cotton Development & Research Association (SIMA CDRA)",
+          "role": "Chairman (2012 – 2014)"
+        },
+        {
+          "org": "MCX, India ITME Society & TEXPROCIL",
+          "role": "Board / Leadership Roles"
+        },
+        {
+          "org": "PSG Management Alumni Association & PSGIM",
+          "role": "Chairman (PSGMAA) & Board of Advisors (PSGIM)"
         }
       ],
-      "contribution": "He served as member of Cotton Advisory Board and Cotton Yarn Advisory Board for more than five years, when he worked towards enhancing cotton crop production and forecasting, and yarn exports. He was the Chairman of Arulmigu Masani Amman Temple and Charities, Annamalai, for over four years, during which the temple underwent major renovations at a cost of Rs. 10 crore. He is also a member of Textile Export Promotion Council. They manage two schools that cater to underprivileged children.",
+      "contribution": "Actively contributes to education, skill development, and cultural heritage as Secretary of Nachimuthu Gounder Rukmani Ammal Charitable Trust, Former Chairman & Managing Trustee of Global Pathway School (for underprivileged children), Governing Council Member of NGM College & PPG College of Technology, Member of the State High-Level Advisory Committee (HR&CE Dept., Govt. of Tamil Nadu), Presently Thakkar & Former Chairman of Arulmigu Masani Amman Temple and Charities (Rs. 10 crore renovation), and Joint Secretary of Sri Purandaradasar Sangeetha Vidyalaya.",
       "coimbatoreConnect": "Coimbatore has not only been a forerunner in entrepreneurial development but also a place where many agricultural families have diversified into business. This gave him the confidence to branch out into business, as a first generation entrepreneur.",
       "voiceForYouth": "He dreams of becoming an entrepreneur. He believes it would give him immense satisfaction, as he would be able to provide employment opportunities to many people while contributing to the creation of wealth for the nation."
     }
