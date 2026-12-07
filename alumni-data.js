@@ -19,7 +19,7 @@ const ALUMNI_DATA = [
           "company": "Sri Bhavani Castings Ltd. (SRMT Group)",
           "period": "Jan 2001 – Present",
           "location": "Kakinada, Andhra Pradesh, India",
-          "url": "https://www.srmt.com/"
+          "url": "https://www.sbcl.in/"
         },
         {
           "role": "General Manager",
