@@ -1100,15 +1100,15 @@ const ALUMNI_DATA = [
   },
   {
     "id": 26,
-    "name": "Mr. Jayakumar Ramadass",
-    "position": "Managing Director, Mahendra Submersible Pumps Pvt, Ltd,Coimbatore",
+    "name": "Mr. Jayakumar Ramdass",
+    "position": "Managing Director, Mahendra Submersible Pumps Pvt. Ltd., Coimbatore",
     "description": "MBA 1983 - 1985 / DA Awardee - 2013",
     "year": 2013,
     "batch": "1983 - 1985",
     "image": "https://psgmaa.com/wp-content/uploads/elementor/thumbs/Jayakumar-q3gmmhjghcj9wbdj1vfk7gy9i5osgbsguu2eeem1jw.png",
     "sector": "Manufacturing & Infrastructure",
     "decade": "1980s",
-    "company": "Ltd,Coimbatore",
+    "company": "Mahendra Submersible Pumps Pvt. Ltd.",
     "profile": {
       "about": "An alumnus of PSG CAS and PSGIM, Mr. Jayakumar Ramdass is Managing Director of Mahendra Submersible Pumps Pvt. Ltd. and Mahendra Spinning Mills Pvt. Ltd., Coimbatore, exporting pumps to 25 countries across 4 continents. He is Past President of SIEMA, Past Chairman of CII Coimbatore Zone, and helped bring ELCOT IT Park and direct international flights to Coimbatore.",
       "contribution": "Former National President of Round Table India and Chairman of the Round Table India Foundation, funding community service projects across India. He serves on the Advisory Councils of PSGIM and several colleges, and is President of the Coimbatore District Tennis Association.",
@@ -1128,6 +1128,10 @@ const ALUMNI_DATA = [
         }
       ],
       "associatedOrgs": [
+        {
+          "org": "PSG Management Alumni Association (PSGMAA)",
+          "role": "Past Chairman"
+        },
         {
           "org": "Confederation of Indian Industry (CII)",
           "role": "Past Chairman, Coimbatore Zone & Member, Southern Region / TN State Council"
